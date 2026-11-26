@@ -1,0 +1,48 @@
+{
+  "params": {
+    "Intercept": 7.990618442145556,
+    "C(nivel, Treatment('Primario completo'))[T.Primario incompleto]": -0.06653761455968592,
+    "C(nivel, Treatment('Primario completo'))[T.Secundario completo]": 0.19408726502803064,
+    "C(nivel, Treatment('Primario completo'))[T.Secundario incompleto]": 0.08425791939214068,
+    "C(nivel, Treatment('Primario completo'))[T.Superior completo]": 0.660740587101366,
+    "C(nivel, Treatment('Primario completo'))[T.Superior incompleto]": 0.3814604231318607,
+    "C(region, Treatment('GBA'))[T.Cuyo]": -0.20033961805985806,
+    "C(region, Treatment('GBA'))[T.NEA]": -0.3302653112978509,
+    "C(region, Treatment('GBA'))[T.NOA]": -0.271263316346816,
+    "C(region, Treatment('GBA'))[T.Pampeana]": -0.07228291660661569,
+    "C(region, Treatment('GBA'))[T.Patagonia]": 0.2012739022407354,
+    "exper": 0.017144589338459026,
+    "exper2": -0.00022897983229594498,
+    "mujer": -0.13496738834283784,
+    "formal": 0.34651339432994166
+  },
+  "educ_tipica": {
+    "Primario completo": 7.0,
+    "Primario incompleto": 4.0,
+    "Secundario completo": 12.0,
+    "Secundario incompleto": 10.0,
+    "Superior completo": 17.0,
+    "Superior incompleto": 14.0
+  },
+  "siguiente": {
+    "Primario incompleto": "Primario completo",
+    "Primario completo": "Secundario completo",
+    "Secundario incompleto": "Secundario completo",
+    "Secundario completo": "Superior completo",
+    "Superior incompleto": "Superior completo",
+    "Superior completo": null
+  },
+  "retorno_mco": 7.635895639275581,
+  "retorno_iv": 11.70624067358026,
+  "serie": {
+    "2024-T2": 7.73,
+    "2024-T3": 7.88,
+    "2024-T4": 7.94,
+    "2025-T1": 7.41,
+    "2025-T2": 7.51,
+    "2025-T3": 7.38,
+    "2025-T4": 7.64
+  },
+  "periodo": "4° trimestre 2025",
+  "n": 14455
+}
